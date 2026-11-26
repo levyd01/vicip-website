@@ -98,12 +98,12 @@
                 </div>
 
                 <div class="card product-card">
-                    <h3>Minimal DSP & Footprint Management</h3>
-                    <p>Consumes only 6 physical DSP blocks on standard FPGA fabric in its baseline profile and fits into a lean 12.7k LUT envelope, preserving high-value mathematical tiles for primary system applications.</p>
+                    <h3>Minimal DSP &amp; Footprint Management</h3>
+                    <p>Consumes only 6 physical DSP blocks on standard FPGA fabric and fits into a lean 12.3k–13.6k LUT envelope, preserving high-value mathematical tiles for primary system applications.</p>
                 </div>
 
                 <div class="card product-card">
-                    <h3>Clean Provenance & Auditability</h3>
+                    <h3>Clean Provenance &amp; Auditability</h3>
                     <p>Developed 100% from the ground up by Vicip. The entire architecture contains no black-box blocks or third-party dependencies, providing absolute structural transparency for rigorous security audits and simplified export compliance.</p>
                 </div>
             </div>
@@ -119,50 +119,77 @@
 
     <section class="product-listing">
         <div class="container">
-            <div class="grid-2">
-                <div class="card product-card" style="background-color: #ffffff; border: 1px solid var(--color-border);">
-                    <h3>Dedicated ML-KEM-512 Mode</h3>
-                    <p><strong>Fully Production Ready & Validated for Delivery</strong></p>
-                    <p>Fully optimized for baseline quantum security, delivering the smallest possible silicon and memory footprint while maintaining complete hardware-level side-channel resilience.</p>
-                    
-                    <ul style="margin: 1rem 0; padding-left: 1.25rem; font-size: 0.9rem; line-height: 1.6; color: var(--color-text-secondary);">
-                        <li><strong>Slice LUTs:</strong> 12,540</li>
-                        <li><strong>Slice Registers:</strong> 8,153</li>
-                        <li><strong>Dedicated DSP Slices:</strong> 6</li>
-                        <li><strong>Block RAM (BRAM):</strong> 4.5 Units (4.8 kB net data)</li>
-                        <li><strong>Timing Closure Target:</strong> 6.25 ns (160 MHz)</li>
-                        <li><strong>Key Generation Latency:</strong> 10,560 cycles (66 µs)</li>
-                        <li><strong>Encapsulation Latency:</strong> 14,240 cycles (89 µs)</li>
-                        <li><strong>Decapsulation Latency:</strong> 19,680 cycles (123 µs)</li>
-                    </ul>
-                    
-                    <a href="NIST_ML-KEM.pdf" class="btn btn-primary" style="margin-top: 1rem;">DOWNLOAD CORE DATASHEET</a>
+            <p style="margin-bottom: 1rem; font-size: 0.95rem; color: var(--color-text-secondary);">
+                <strong>Performance &amp; Utilization Summary</strong> — AMD/Xilinx Artix-7 200T at 160 MHz (6.25 ns), standalone pre-synthesis builds:
+            </p>
+
+            <div style="overflow-x: auto; margin-bottom: 2rem;">
+                <table style="width: 100%; border-collapse: collapse; background-color: #ffffff; border: 1px solid var(--color-border); font-size: 0.9rem;">
+                    <thead>
+                        <tr style="background-color: var(--color-hover); text-align: left;">
+                            <th style="padding: 0.75rem; border-bottom: 1px solid var(--color-border);">Parameter Set</th>
+                            <th style="padding: 0.75rem; border-bottom: 1px solid var(--color-border);">KeyGen</th>
+                            <th style="padding: 0.75rem; border-bottom: 1px solid var(--color-border);">Encaps</th>
+                            <th style="padding: 0.75rem; border-bottom: 1px solid var(--color-border);">Decaps</th>
+                            <th style="padding: 0.75rem; border-bottom: 1px solid var(--color-border);">LUTs</th>
+                            <th style="padding: 0.75rem; border-bottom: 1px solid var(--color-border);">FFs</th>
+                            <th style="padding: 0.75rem; border-bottom: 1px solid var(--color-border);">BRAM</th>
+                            <th style="padding: 0.75rem; border-bottom: 1px solid var(--color-border);">DSPs</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td style="padding: 0.75rem; border-bottom: 1px solid var(--color-border);"><strong>ML-KEM-512</strong></td>
+                            <td style="padding: 0.75rem; border-bottom: 1px solid var(--color-border);">10,582 cyc (66.1 µs)</td>
+                            <td style="padding: 0.75rem; border-bottom: 1px solid var(--color-border);">14,304 cyc (89.4 µs)</td>
+                            <td style="padding: 0.75rem; border-bottom: 1px solid var(--color-border);">19,740 cyc (123.4 µs)</td>
+                            <td style="padding: 0.75rem; border-bottom: 1px solid var(--color-border);">12,540</td>
+                            <td style="padding: 0.75rem; border-bottom: 1px solid var(--color-border);">8,153</td>
+                            <td style="padding: 0.75rem; border-bottom: 1px solid var(--color-border);">4.5</td>
+                            <td style="padding: 0.75rem; border-bottom: 1px solid var(--color-border);">6</td>
+                        </tr>
+                        <tr>
+                            <td style="padding: 0.75rem; border-bottom: 1px solid var(--color-border);"><strong>ML-KEM-768</strong></td>
+                            <td style="padding: 0.75rem; border-bottom: 1px solid var(--color-border);">19,183 cyc (119.9 µs)</td>
+                            <td style="padding: 0.75rem; border-bottom: 1px solid var(--color-border);">24,048 cyc (150.3 µs)</td>
+                            <td style="padding: 0.75rem; border-bottom: 1px solid var(--color-border);">31,481 cyc (196.8 µs)</td>
+                            <td style="padding: 0.75rem; border-bottom: 1px solid var(--color-border);">12,349</td>
+                            <td style="padding: 0.75rem; border-bottom: 1px solid var(--color-border);">7,948</td>
+                            <td style="padding: 0.75rem; border-bottom: 1px solid var(--color-border);">4.5</td>
+                            <td style="padding: 0.75rem; border-bottom: 1px solid var(--color-border);">6</td>
+                        </tr>
+                        <tr>
+                            <td style="padding: 0.75rem;"><strong>ML-KEM-1024</strong></td>
+                            <td style="padding: 0.75rem;">30,418 cyc (190.1 µs)</td>
+                            <td style="padding: 0.75rem;">36,317 cyc (227.0 µs)</td>
+                            <td style="padding: 0.75rem;">45,694 cyc (285.6 µs)</td>
+                            <td style="padding: 0.75rem;">13,630</td>
+                            <td style="padding: 0.75rem;">8,067</td>
+                            <td style="padding: 0.75rem;">5.5</td>
+                            <td style="padding: 0.75rem;">6</td>
+                        </tr>
+                    </tbody>
+                </table>
+                <div style="margin-top: 1rem;">
+                    <a href="NIST_ML-KEM.pdf" class="btn btn-primary">DOWNLOAD CORE DATASHEET</a>
                 </div>
-    
-                <div class="card product-card" style="display: flex; flex-direction: column; justify-content: space-between; background-color: var(--color-hover); border: 1px solid var(--color-border);">
+            </div>
+
+            <div class="grid-2">
+                <div class="card product-card" style="display: flex; flex-direction: column; justify-content: space-between; background-color: #ffffff; border: 1px solid var(--color-border);">
                     <div>
-                        <h3>Dedicated ML-KEM-768 Mode</h3>
-                        <p><strong>Hardwired Mid-Tier Quantum Security Profile</strong></p>
-                        <p>Statically instantiates a hardwired cryptographic matrix engine configured exclusively for standalone ML-KEM-768 (k=3) execution pipelines, removing resource dependencies associated with baseline operations.</p>
-                        <hr style="border: 0; border-top: 1px solid var(--color-border); margin: 1.5rem 0;">
-                        
-                        <h3>Dedicated ML-KEM-1024 Mode</h3>
-                        <p><strong>Hardwired High-Assurance Quantum Security Profile</strong></p>
-                        <p>Statically instantiates a hardwired cryptographic matrix engine configured exclusively for standalone ML-KEM-1024 (k=4) execution pipelines — NIST's top post-quantum security category — for applications where the highest assurance level is required without lower-tier support.</p>
+                        <h3>Standalone Parameter Profiles</h3>
+                        <p><strong>Dedicated ML-KEM-512, ML-KEM-768, or ML-KEM-1024</strong></p>
+                        <p>Statically synthesizes a single FIPS 203 security parameter set (<em>k</em> = 2, 3, or 4) for minimal footprint and dedicated single-profile operation.</p>
                     </div>
                     <a href="contact.html" class="btn btn-primary" style="align-self: flex-start; margin-top: 1.5rem;">REQUEST CONFIGURATION OPTIONS</a>
                 </div>
- 
+
                 <div class="card product-card" style="display: flex; flex-direction: column; justify-content: space-between; background-color: var(--color-hover); border: 1px solid var(--color-border);">
                     <div>
-                        <h3>Dynamic Dual-Mode Profile</h3>
-                        <p><strong>Runtime Selectable Multi-Tier Acceleration</strong></p>
-                        <p>Instantiates a versatile cryptographic subsystem supporting <strong>both ML-KEM-512 and ML-KEM-768</strong> execution loops. Shifting security thresholds is managed dynamically via integrated software configuration registers mapped directly onto the APB interface.</p>
-                        <hr style="border: 0; border-top: 1px solid var(--color-border); margin: 1.5rem 0;">
- 
-                        <h3>Dynamic Tri-Mode Profile</h3>
-                        <p><strong>Runtime Selectable Full-Spectrum Acceleration</strong></p>
-                        <p>Instantiates the most versatile subsystem, supporting <strong>ML-KEM-512, ML-KEM-768, and ML-KEM-1024</strong> execution loops in a single engine. Security thresholds are switched dynamically at runtime via software configuration registers mapped directly onto the APB interface — ideal for platforms that must serve multiple assurance tiers from one silicon footprint.</p>
+                        <h3>Dynamic Multi-Mode Profiles</h3>
+                        <p><strong>Runtime Selectable Dual (768/512) or Tri-Mode (1024/768/512)</strong></p>
+                        <p>Switches security tiers dynamically at runtime via APB configuration registers within a single hardware build sized to the largest enabled profile.</p>
                     </div>
                     <a href="contact.html" class="btn btn-primary" style="align-self: flex-start; margin-top: 1.5rem;">REQUEST CONFIGURATION OPTIONS</a>
                 </div>
@@ -228,15 +255,4 @@
                 <strong>Vicip Ltd.</strong><br>
                 Diogenous 7<br>
                 Xylofagou 7520, Cyprus<br><br>
-                CID Number: HE 455615<br>
-                TAX ID: CY60043877H
-            </div>
-        </div>
-
-        <div class="container footer-copyright">
-            &copy; 2026 Vicip. All rights reserved.
-        </div>
-    </footer>
-
-</body>
-</html>
+                CID Number: HE 4
