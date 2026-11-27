@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-3DBSX8DK7Z"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-3DBSX8DK7Z');
+    </script>
+    <link rel="canonical" href="https://vic-ip.com/ml-dsa.html" />
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="ACVP-verified FIPS 204 ML-DSA post-quantum digital signature hardware IP core. Ultra-lean monolithic RTL supporting ML-DSA-44 and ML-DSA-65, with ML-DSA-87 and expanded SCA countermeasures in development." />
+
+    <title>Vicip | ML-DSA PQC IP Core - NIST FIPS 204 Compliance</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org/",
+      "@type": "Product",
+      "name": "VIC-ML-DSA-X Post-Quantum Digital Signature IP Core",
+      "description": "Ultra-lean, ACVP-verified, SCA-protected monolithic RTL hardware IP core implementing NIST FIPS 204 ML-DSA-44 and ML-DSA-65, with ML-DSA-87 and expanded side-channel countermeasures under active development.",
+      "brand": {
+        "@type": "Brand",
+        "name": "Vicip"
+      },
+      "category": "Intellectual Property / Silicon IP Core"
+    }
+    </script>
+</head>
+<body>
+
+    <header class="header">
+        <div class="container navbar">
+            <a href="/" class="logo">
+                <img src="vicip_logo.png" alt="Vicip Logo" class="logo-img">
+            </a>
+            
+            <nav class="nav-links">
+                <a href="products.html">PRODUCTS</a>
+                <a href="industries.html">INDUSTRIES</a>
+                <a href="resources.html">RESOURCES</a>
+                <a href="contact.html">CONTACT</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="container">
+            <h1>VIC-ML-DSA-X Post-Quantum Digital Signature Core</h1>
+            <p>
+                Ultra-lean, ACVP-verified, SCA-protected IP core for NIST FIPS 204 compliance. 
+                Pure monolithic hardware RTL performing Key Generation, Signing, and Verification 
+                without a soft processor or external firmware dependency.
+            </p>
+        </div>
+    </section>
+
+    <section class="image-section">
+        <div class="container">
+            <img src="ML-DSA-top.png" alt="VIC-ML-DSA-X post-quantum digital signature hardware block diagram" class="feature-image">
+        </div>
+    </section>
+
+    <section class="dark-callout">
+        <div class="container"> 
+            <h2 class="callout-title">Quantum-Resistant Digital Signatures in Pure Hardware</h2>
+            <p class="callout-subtitle">NIST FIPS 204 establishes the post-quantum standard for verifiable firmware, boot, and device authentication.</p>
+            <div class="callout-content">
+                <p>VIC-ML-DSA-X is a monolithic hardware IP core implementing the NIST FIPS 204 Module-Lattice-Based Digital Signature Algorithm (ML-DSA) standard for ML-DSA-44 and ML-DSA-65. Built as a self-contained hardware state machine without a soft processor or external firmware dependency, it executes key generation, signing, and verification entirely in hardware.</p>
+                <p>Developed in-house by Vicip with zero third-party IP dependencies, the core synthesizes compactly at 125 MHz (8 ns) on 7-Series FPGA fabric with standard AMBA APB control and AXI4-Stream data interfaces, keeping secret key state internal between KeyGen and Signing without external serialization.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="product-listing">
+        <div class="container">
+            <h2>Key Features &amp; Benefits</h2>
+            
+            <div class="grid-2">
+                <div class="card product-card">
+                    <h3>FIPS 204 Parameter Set Support</h3>
+                    <p>Supports ML-DSA-44 and ML-DSA-65 parameter sets via a single configurable RTL core defined at synthesis time through a Verilog parameter. <strong>ML-DSA-87 is currently under active development</strong> to complete full parameter-set coverage.</p>
+                </div>
+
+                <div class="card product-card">
+                    <h3>ACVP Simulation Verified</h3>
+                    <p>Successfully passes all NIST Automated Cryptographic Validation Program (ACVP) test vectors for ML-DSA Key Generation, Signature Generation, and Signature Verification in RTL simulation. <em>(Simulation-verified; external CAVP lab validation is separate. No CAVP certificate.)</em></p>
+                </div>
+                
+                <div class="card product-card">
+                    <h3>Algorithmic SCA Protection &amp; Roadmap</h3>
+                    <p>Combines always-on Keccak time desynchronization (pseudo-random cycle stall injection inside the SHAKE/Keccak sponge datapath) with a pre-synthesis optional constant-iteration signing flow on rejected <em>z</em> or <em>h</em> checks. <strong>Additional side-channel countermeasures</strong> (such as execution shuffling and masked gadgets) are currently under development.</p>
+                </div>
+
+                <div class="card product-card">
+                    <h3>Pure Monolithic RTL</h3>
+                    <p>Self-contained hardware state machine with zero embedded CPU or firmware dependencies. Internal secret key state is retained directly between KeyGen and Signature operations without external serialization.</p>
+                </div>
+
+                <div class="card product-card">
+                    <h3>Standard Interfaces &amp; Compact Footprint</h3>
+                    <p>Features an AMBA APB slave control plane and AXI4-Stream data plane (verified in synchronous and asynchronous AXI modes), synthesizing compactly at 125 MHz (8 ns) on Xilinx Artix-7 fabric.</p>
+                </div>
+
+                <div class="card product-card">
+                    <h3>Clean IP Provenance &amp; Deliverables</h3>
+                    <p>Developed 100% in-house by Vicip with zero third-party IP dependencies. Delivered with synthesizable Verilog/SystemVerilog RTL, self-checking ACVP simulation testbenches, and integration documentation.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="white-callout">
+        <div class="container">
+            <h2>Supported Modes &amp; Development Roadmap</h2>
+            <p>
+                The current release provides pre-synthesis standalone builds for <strong>ML-DSA-44</strong> and <strong>ML-DSA-65</strong> with always-on Keccak random stall injection and optional constant-iteration signing execution. 
+                <strong>Under Development:</strong> Support for the <strong>ML-DSA-87</strong> parameter set alongside <strong>additional hardware side-channel countermeasures</strong> for higher-assurance physical security tiers.
+            </p>
+        </div>
+    </section>
+
+    <section class="product-listing">
+        <div class="container">
+            <p style="margin-bottom: 1rem; font-size: 0.95rem; color: var(--color-text-secondary);">
+                <strong>Latency &amp; Throughput Summary</strong> — AMD/Xilinx Artix-7 200T, 125 MHz (8 ns clock period). All cycle counts include always-on Keccak random stall injection (with non-zero seed enforcement). Secret key state remains internal between KeyGen and Signature without external serialization:
+            </p>
+
+            <div style="overflow-x: auto; margin-bottom: 2rem;">
+                <table style="width: 100%; border-collapse: collapse; background-color: #ffffff; border: 1px solid var(--color-border); font-size: 0.9rem;">
+                    <thead>
+                        <tr style="background-color: var(--color-hover); text-align: left;">
+                            <th style="padding: 0.75rem; border-bottom: 1px solid var(--color-border);">Operation</th>
+                            <th style="padding: 0.75rem; border-bottom: 1px solid var(--color-border);">ML-DSA-44</th>
+                            <th style="padding: 0.75rem; border-bottom: 1px solid var(--color-border);">ML-DSA-65</th>
+                            <th style="padding: 0.75rem; border-bottom: 1px solid var(--color-border);">Notes</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td style="padding: 0.75rem; border-bottom: 1px solid var(--color-border);"><strong>KeyGen (avg, N=500)</strong></td>
+                            <td style="padding: 0.75rem; border-bottom: 1px solid var(--color-border);">19,805 cyc (158.4 µs)</td>
+                            <td style="padding: 0.75rem; border-bottom: 1px solid var(--color-border);">30,730 cyc (245.8 µs)</td>
+                            <td style="padding: 0.75rem; border-bottom: 1px solid var(--color-border);">Includes internal NTT setup of s1, s2</td>
+                        </tr>
+                        <tr>
+                            <td style="padding: 0.75rem; border-bottom: 1px solid var(--color-border);"><strong>Sign (min)</strong></td>
+                            <td style="padding: 0.75rem; border-bottom: 1px solid var(--color-border);">37,721 cyc (301.8 µs)</td>
+                            <td style="padding: 0.75rem; border-bottom: 1px solid var(--color-border);">54,540 cyc (436.3 µs)</td>
+                            <td style="padding: 0.75rem; border-bottom: 1px solid var(--color-border);">Init + one accepted iteration (min. observed)</td>
+                        </tr>
+                        <tr>
+                            <td style="padding: 0.75rem; border-bottom: 1px solid var(--color-border);"><strong>Sign (avg, N=500)</strong></td>
+                            <td style="padding: 0.75rem; border-bottom: 1px solid var(--color-border);">109,564 cyc (876.5 µs)</td>
+                            <td style="padding: 0.75rem; border-bottom: 1px solid var(--color-border);">172,779 cyc (1.382 ms)</td>
+                            <td style="padding: 0.75rem; border-bottom: 1px solid var(--color-border);">Measured mean ~4.37 / ~4.85 iterations (44/65)</td>
+                        </tr>
+                        <tr>
+                            <td style="padding: 0.75rem; border-bottom: 1px solid var(--color-border);"><strong>Verify</strong></td>
+                            <td style="padding: 0.75rem; border-bottom: 1px solid var(--color-border);">20,918 cyc (167.3 µs)</td>
+                            <td style="padding: 0.75rem; border-bottom: 1px solid var(--color-border);">30,853 cyc (246.8 µs)</td>
+                            <td style="padding: 0.75rem; border-bottom: 1px solid var(--color-border);">Valid signature</td>
+                        </tr>
+                        <tr>
+                            <td style="padding: 0.75rem; border-bottom: 1px solid var(--color-border);"><strong>KeyGen + Sign (min)</strong></td>
+                            <td style="padding: 0.75rem; border-bottom: 1px solid var(--color-border);">57,526 cyc (460.2 µs)</td>
+                            <td style="padding: 0.75rem; border-bottom: 1px solid var(--color-border);">85,270 cyc (682.2 µs)</td>
+                            <td style="padding: 0.75rem; border-bottom: 1px solid var(--color-border);">Sum of KeyGen (avg) and Sign (min)</td>
+                        </tr>
+                        <tr>
+                            <td style="padding: 0.75rem;"><strong>KeyGen + Sign (avg, N=500)</strong></td>
+                            <td style="padding: 0.75rem;">129,369 cyc (1.035 ms)</td>
+                            <td style="padding: 0.75rem;">203,509 cyc (1.628 ms)</td>
+                            <td style="padding: 0.75rem;">Sum of the KeyGen and Sign averages</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <p style="margin-bottom: 1rem; font-size: 0.95rem; color: var(--color-text-secondary);">
+                <strong>FPGA Resource Utilization</strong> — AMD/Xilinx Artix-7 200T, 125 MHz (8 ns clock period):
+            </p>
+
+            <div style="overflow-x: auto; margin-bottom: 2rem;">
+                <table style="width: 100%; border-collapse: collapse; background-color: #ffffff; border: 1px solid var(--color-border); font-size: 0.9rem;">
+                    <thead>
+                        <tr style="background-color: var(--color-hover); text-align: left;">
+                            <th style="padding: 0.75rem; border-bottom: 1px solid var(--color-border);">Metric</th>
+                            <th style="padding: 0.75rem; border-bottom: 1px solid var(--color-border);">ML-DSA-44</th>
+                            <th style="padding: 0.75rem; border-bottom: 1px solid var(--color-border);">ML-DSA-65</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td style="padding: 0.75rem; border-bottom: 1px solid var(--color-border);"><strong>Slice LUTs</strong> (Logic / Memory)</td>
+                            <td style="padding: 0.75rem; border-bottom: 1px solid var(--color-border);">18,728 (18,677 / 51)</td>
+                            <td style="padding: 0.75rem; border-bottom: 1px solid var(--color-border);">18,203 (18,153 / 50)</td>
+                        </tr>
+                        <tr>
+                            <td style="padding: 0.75rem; border-bottom: 1px solid var(--color-border);"><strong>Slice Registers</strong></td>
+                            <td style="padding: 0.75rem; border-bottom: 1px solid var(--color-border);">11,354</td>
+                            <td style="padding: 0.75rem; border-bottom: 1px solid var(--color-border);">11,472</td>
+                        </tr>
+                        <tr>
+                            <td style="padding: 0.75rem; border-bottom: 1px solid var(--color-border);"><strong>Slices</strong></td>
+                            <td style="padding: 0.75rem; border-bottom: 1px solid var(--color-border);">6,087</td>
+                            <td style="padding: 0.75rem; border-bottom: 1px solid var(--color-border);">5,937</td>
+                        </tr>
+                        <tr>
+                            <td style="padding: 0.75rem; border-bottom: 1px solid var(--color-border);"><strong>Block RAM Tile</strong></td>
+                            <td style="padding: 0.75rem; border-bottom: 1px solid var(--color-border);">10.5</td>
+                            <td style="padding: 0.75rem; border-bottom: 1px solid var(--color-border);">11.5</td>
+                        </tr>
+                        <tr>
+                            <td style="padding: 0.75rem; border-bottom: 1px solid var(--color-border);"><strong>DSPs</strong></td>
+                            <td style="padding: 0.75rem; border-bottom: 1px solid var(--color-border);">32</td>
+                            <td style="padding: 0.75rem; border-bottom: 1px solid var(--color-border);">32</td>
+                        </tr>
+                        <tr>
+                            <td style="padding: 0.75rem; border-bottom: 1px solid var(--color-border);"><strong>F7 / F8 Muxes</strong></td>
+                            <td style="padding: 0.75rem; border-bottom: 1px solid var(--color-border);">464 / 104</td>
+                            <td style="padding: 0.75rem; border-bottom: 1px solid var(--color-border);">412 / 103</td>
+                        </tr>
+                        <tr>
+                            <td style="padding: 0.75rem;"><strong>BUFGCTRL</strong></td>
+                            <td style="padding: 0.75rem;">1</td>
+                            <td style="padding: 0.75rem;">1</td>
+                        </tr>
+                    </tbody>
+                </table>
+                <div style="margin-top: 1rem;">
+                    <a href="NIST_ML-DSA.pdf" class="btn btn-primary">DOWNLOAD CORE DATASHEET</a>
+                </div>
+            </div>
+
+            <div class="grid-2">
+                <div class="card product-card" style="display: flex; flex-direction: column; justify-content: space-between; background-color: #ffffff; border: 1px solid var(--color-border);">
+                    <div>
+                        <h3>Available Today: ML-DSA-44 &amp; ML-DSA-65</h3>
+                        <p><strong>Pre-Synthesis Standalone Configurations</strong></p>
+                        <p>Configure ML-DSA-44 or ML-DSA-65 at synthesis time with APB control plane, AXI4-Stream data plane (seeds, keys, messages, and signatures), always-on Keccak random stall injection, and optional constant-iteration signing.</p>
+                    </div>
+                    <a href="contact.html" class="btn btn-primary" style="align-self: flex-start; margin-top: 1.5rem;">REQUEST EVALUATION LICENSING</a>
+                </div>
+
+                <div class="card product-card" style="display: flex; flex-direction: column; justify-content: space-between; background-color: var(--color-hover); border: 1px solid var(--color-border);">
+                    <div>
+                        <h3>In Development: ML-DSA-87 &amp; Expanded SCA</h3>
+                        <p><strong>Next-Generation Parameter &amp; Hardening Roadmap</strong></p>
+                        <p>Support for NIST security level 5 (<strong>ML-DSA-87</strong>) and <strong>additional side-channel countermeasures</strong> are actively under development. Contact our engineering team for early-access schedules and custom parameter targets.</p>
+                    </div>
+                    <a href="contact.html" class="btn btn-primary" style="align-self: flex-start; margin-top: 1.5rem;">INQUIRE ABOUT ROADMAP</a>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <section class="industry-list">
+        <div class="container">
+            <h2>Target Applications</h2>
+            <p>Integrate our ultra-lean, hardware-accelerated VIC-ML-DSA-X IP core to authenticate critical firmware and communications:</p>
+            
+            <div class="grid-2">
+                <div class="card industry-card">
+                    <h3>Post-Quantum Secure Boot</h3>
+                    <p>Hardware-enforced firmware, bitstream, and root-of-trust signature verification during system boot without soft-core processor overhead.</p>
+                </div>
+
+                <div class="card industry-card">
+                    <h3>Automotive V2X &amp; ECU Security</h3>
+                    <p>Low-latency hardware signing and verification protecting vehicle-to-everything messaging, ECU firmware updates, and in-vehicle gateways.</p>
+                </div>
+                
+                <div class="card industry-card">
+                    <h3>Industrial IoT TLS/DTLS Gateways</h3>
+                    <p>Compact FPGA acceleration enabling resource-constrained industrial controllers and gateways to authenticate sessions and OTA updates with quantum-safe signatures.</p>
+                </div>
+
+                <div class="card industry-card">
+                    <h3>Space &amp; Radiation-Tolerant Communications</h3>
+                    <p>Monolithic RTL without third-party dependencies, tailored for tight logic budgets in spaceborne payloads, command authentication, and telemetry downlinks.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="dark-callout">
+        <div class="container">
+            <h2>Ready to secure your design with FIPS 204 signatures?</h2>
+            <p>Contact Vicip for evaluation licensing, ASIC target metrics, custom parameter configurations, or early updates on ML-DSA-87 and upcoming SCA features.</p>
+            <div style="margin-top: 2rem; display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap;">
+                <a href="resources.html" class="btn btn-secondary">TECHNICAL RESOURCES</a>
+                <a href="contact.html" class="btn btn-primary">CONTACT ENGINEERING</a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container footer-content">
+            <div class="footer-logo">
+                <a href="/"> <img src="vicip_logo.png" alt="Vicip Logo" class="footer-img">
+                </a>
+            </div>
+
+            <div class="footer-links">
+                <a href="products.html">Products</a>
+                <a href="industries.html">Industries</a>
+                <a href="resources.html">Resources</a>
+                <a href="contact.html">Contact</a>
+            </div>
+
+            <div class="footer-address">
+                <strong>Vicip Ltd.</strong><br>
+                Diogenous 7<br>
+                Xylofagou 7520, Cyprus<br><br>
+                CID Number: HE 455615<br>
+                TAX ID: CY60043877H
+            </div>
+        </div>
+
+        <div class="container footer-copyright">
+            &copy; 2025 Vicip. All rights reserved.
+        </div>
+    </footer>
+
+</body>
+</html>

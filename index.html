@@ -138,23 +138,22 @@
         <section class="white-callout">
             <div class="container">
                 <div class="white-callout-content">
-                    <h2>VIC-ML-DSA-X (FIPS 204) Digital Signature IP Core — ACVP Vector Validated</h2>
+                    <h2>VIC-ML-DSA-X (FIPS 204) Digital Signature IP Core — Fully Validated</h2>
                     <p>
-                        Vicip has successfully completed internal test suite validation against official NIST ACVP public test vectors for all three ML-DSA primitives — 
-                        <strong>KeyGen</strong>, <strong>Sign</strong>, and <strong>Verify</strong> (currently tested on the ML-DSA-44 parameter set). 
-                        Our implementation strictly enforces FIPS 204 boundary conditions, polynomial norm bounds, and hint delimiter 
-                        validations in hardware to deliver robust, malleability-resistant signature processing.
+                        Our monolithic <strong>VIC-ML-DSA-X</strong> hardware IP core implements the NIST FIPS 204 digital signature standard for 
+                        <strong>ML-DSA-44</strong> and <strong>ML-DSA-65</strong>, executing <strong>KeyGen</strong>, <strong>Sign</strong>, and <strong>Verify</strong> 
+                        in self-contained RTL without a soft processor or external firmware dependency. It passes NIST ACVP test vectors in RTL simulation, 
+                        integrates AMBA APB control and AXI4-Stream data interfaces, and includes timing-hiding side-channel mitigation with always-on 
+                        Keccak random stall injection and pre-synthesis optional constant-iteration signing.
                     </p>
                     <p>
-                        With complete test vector sign-off achieved across all functional blocks, development is actively progressing to wrap 
-                        the core in standard <strong>APB and AXI system interfaces</strong> for SoC integration, followed by expanding support 
-                        to <strong>ML-DSA-65</strong> and <strong>ML-DSA-87</strong> parameter sets enabled by our modular RTL architecture.
+                        <strong>ML-DSA-87</strong> support and <strong>additional side-channel countermeasures</strong> are currently under active development 
+                        to expand parameter coverage and physical security assurance.
                     </p>
                 </div>
-                <div class="btn-placeholder" aria-hidden="true"></div>
+                <a href="ml-dsa.html" class="btn btn-primary">VIEW ML-DSA CORE</a>
             </div>
-        </section>
-        
+        </section>        
         <section class="white-callout">
             <div class="container"> 
                 <div class="white-callout-content">
