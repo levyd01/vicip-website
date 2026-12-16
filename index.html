@@ -37,7 +37,7 @@
         "Ascon AEAD"
       ]
     }
-</script>
+    </script>
 </head>
 <body>
 
@@ -126,34 +126,32 @@
         <section class="white-callout">
             <div class="container">
                 <div class="white-callout-content">
-                    <h2>VIC-ML-KEM-X (FIPS 203) Key Encapsulation IP Core — Fully Validated</h2>
+                    <h2>VIC-ML-KEM-X (FIPS 203) Key Encapsulation IP Core — Production-Ready &amp; Deliverable</h2>
                     <p>
-                        Our flexible VIC-ML-KEM-X hardware accelerator is production-ready, fully compliant with the definitive FIPS 203 standard, and 100% ACVP verified across all execution blocks. The monolithic public-key subsystem supports ML-KEM-1024, ML-KEM-768, and ML-KEM-512, available in five pre-synthesis configurations: standalone, area-optimized 512-only, 768-only, or 1024-only engines, or dynamic multi-mode cores — dual-mode (768/512) or tri-mode (1024/768/512) — switchable on the fly via APB register controls. All variants operate comfortably within high-frequency clock domains and feature low-overhead physical defenses — including 2-share Boolean comparison masking, randomized coefficient execution shuffling, and dynamic PRNG state-mixing — to safely eliminate localized Side-Channel Analysis (SCA) leakage profiles without sacrificing silicon efficiency.
+                        Our flexible <strong>VIC-ML-KEM-X</strong> hardware accelerator is deliverable across all FIPS 203 parameter sets — 
+                        <strong>ML-KEM-512</strong>, <strong>ML-KEM-768</strong>, and <strong>ML-KEM-1024</strong> — and 100% verified against official NIST ACVP test vectors across all execution blocks. The monolithic public-key subsystem is available in five pre-synthesis configurations: standalone, area-optimized 512-only, 768-only, or 1024-only engines, or dynamic multi-mode cores — dual-mode (768/512) or tri-mode (1024/768/512) — switchable on the fly via APB register controls. All variants operate comfortably within high-frequency clock domains and feature low-overhead physical defenses — including 2-share Boolean comparison masking, randomized coefficient execution shuffling, and dynamic PRNG state-mixing — to safely eliminate localized Side-Channel Analysis (SCA) leakage profiles without sacrificing silicon efficiency.
                     </p>
                 </div>
-                <a href="products/ml-kem.html" class="btn btn-primary">VIEW ML-KEM CORE</a>
+                <a href="ml-kem.html" class="btn btn-primary">VIEW ML-KEM CORE</a>
             </div>
         </section>
 
         <section class="white-callout">
             <div class="container">
                 <div class="white-callout-content">
-                    <h2>VIC-ML-DSA-X (FIPS 204) Digital Signature IP Core — Fully Validated</h2>
+                    <h2>VIC-ML-DSA-X (FIPS 204) Digital Signature IP Core — Fully Verified &amp; Deliverable</h2>
                     <p>
-                        Our monolithic <strong>VIC-ML-DSA-X</strong> hardware IP core implements the NIST FIPS 204 digital signature standard for 
-                        <strong>ML-DSA-44</strong> and <strong>ML-DSA-65</strong>, executing <strong>KeyGen</strong>, <strong>Sign</strong>, and <strong>Verify</strong> 
-                        in self-contained RTL without a soft processor or external firmware dependency. It passes NIST ACVP test vectors in RTL simulation, 
-                        integrates AMBA APB control and AXI4-Stream data interfaces, and includes timing-hiding side-channel mitigation with always-on 
+                        Our monolithic <strong>VIC-ML-DSA-X</strong> hardware IP core implements the complete NIST FIPS 204 digital signature standard across all parameter sets — 
+                        <strong>ML-DSA-44</strong>, <strong>ML-DSA-65</strong>, and <strong>ML-DSA-87</strong> — executing <strong>KeyGen</strong>, <strong>Sign</strong>, and <strong>Verify</strong> 
+                        in self-contained RTL without a soft processor or external firmware dependency. Every parameter set passes official NIST ACVP test vectors in RTL simulation, 
+                        making the full ML-DSA suite deliverable today with AMBA APB control and AXI4-Stream data interfaces, plus timing-hiding side-channel mitigation featuring 
                         Keccak random stall injection and pre-synthesis optional constant-iteration signing.
-                    </p>
-                    <p>
-                        <strong>ML-DSA-87</strong> support and <strong>additional side-channel countermeasures</strong> are currently under active development 
-                        to expand parameter coverage and physical security assurance.
                     </p>
                 </div>
                 <a href="ml-dsa.html" class="btn btn-primary">VIEW ML-DSA CORE</a>
             </div>
         </section>        
+
         <section class="white-callout">
             <div class="container"> 
                 <div class="white-callout-content">
