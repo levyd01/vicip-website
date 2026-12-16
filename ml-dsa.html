@@ -138,44 +138,51 @@
                             <th style="padding: 0.75rem; border-bottom: 1px solid var(--color-border);">Operation</th>
                             <th style="padding: 0.75rem; border-bottom: 1px solid var(--color-border);">ML-DSA-44</th>
                             <th style="padding: 0.75rem; border-bottom: 1px solid var(--color-border);">ML-DSA-65</th>
+                            <th style="padding: 0.75rem; border-bottom: 1px solid var(--color-border);">ML-DSA-87</th>
                             <th style="padding: 0.75rem; border-bottom: 1px solid var(--color-border);">Notes</th>
                         </tr>
                     </thead>
                     <tbody>
                         <tr>
                             <td style="padding: 0.75rem; border-bottom: 1px solid var(--color-border);"><strong>KeyGen (avg, N=500)</strong></td>
-                            <td style="padding: 0.75rem; border-bottom: 1px solid var(--color-border);">19,805 cyc (158.4 µs)</td>
-                            <td style="padding: 0.75rem; border-bottom: 1px solid var(--color-border);">30,730 cyc (245.8 µs)</td>
+                            <td style="padding: 0.75rem; border-bottom: 1px solid var(--color-border);">19,202 cyc (153.6 µs)</td>
+                            <td style="padding: 0.75rem; border-bottom: 1px solid var(--color-border);">29,659 cyc (237.3 µs)</td>
+                            <td style="padding: 0.75rem; border-bottom: 1px solid var(--color-border);">41,789 cyc (334.3 µs)</td>
                             <td style="padding: 0.75rem; border-bottom: 1px solid var(--color-border);">Includes internal NTT setup of s1, s2</td>
                         </tr>
                         <tr>
                             <td style="padding: 0.75rem; border-bottom: 1px solid var(--color-border);"><strong>Sign (min)</strong></td>
-                            <td style="padding: 0.75rem; border-bottom: 1px solid var(--color-border);">37,721 cyc (301.8 µs)</td>
-                            <td style="padding: 0.75rem; border-bottom: 1px solid var(--color-border);">54,540 cyc (436.3 µs)</td>
+                            <td style="padding: 0.75rem; border-bottom: 1px solid var(--color-border);">21,108 cyc (168.9 µs)</td>
+                            <td style="padding: 0.75rem; border-bottom: 1px solid var(--color-border);">30,226 cyc (241.8 µs)</td>
+                            <td style="padding: 0.75rem; border-bottom: 1px solid var(--color-border);">43,128 cyc (345.0 µs)</td>
                             <td style="padding: 0.75rem; border-bottom: 1px solid var(--color-border);">Init + one accepted iteration (min. observed)</td>
                         </tr>
                         <tr>
                             <td style="padding: 0.75rem; border-bottom: 1px solid var(--color-border);"><strong>Sign (avg, N=500)</strong></td>
-                            <td style="padding: 0.75rem; border-bottom: 1px solid var(--color-border);">109,564 cyc (876.5 µs)</td>
-                            <td style="padding: 0.75rem; border-bottom: 1px solid var(--color-border);">172,779 cyc (1.382 ms)</td>
-                            <td style="padding: 0.75rem; border-bottom: 1px solid var(--color-border);">Measured mean ~4.37 / ~4.85 iterations (44/65)</td>
+                            <td style="padding: 0.75rem; border-bottom: 1px solid var(--color-border);">105,713 cyc (845.7 µs)</td>
+                            <td style="padding: 0.75rem; border-bottom: 1px solid var(--color-border);">181,367 cyc (1.451 ms)</td>
+                            <td style="padding: 0.75rem; border-bottom: 1px solid var(--color-border);">193,583 cyc (1.549 ms)</td>
+                            <td style="padding: 0.75rem; border-bottom: 1px solid var(--color-border);">Measured mean ~4.35 / ~5.31 / ~3.74 iterations (44/65/87)</td>
                         </tr>
                         <tr>
                             <td style="padding: 0.75rem; border-bottom: 1px solid var(--color-border);"><strong>Verify</strong></td>
-                            <td style="padding: 0.75rem; border-bottom: 1px solid var(--color-border);">20,918 cyc (167.3 µs)</td>
-                            <td style="padding: 0.75rem; border-bottom: 1px solid var(--color-border);">30,853 cyc (246.8 µs)</td>
+                            <td style="padding: 0.75rem; border-bottom: 1px solid var(--color-border);">20,195 cyc (161.6 µs)</td>
+                            <td style="padding: 0.75rem; border-bottom: 1px solid var(--color-border);">29,604 cyc (236.8 µs)</td>
+                            <td style="padding: 0.75rem; border-bottom: 1px solid var(--color-border);">42,737 cyc (341.9 µs)</td>
                             <td style="padding: 0.75rem; border-bottom: 1px solid var(--color-border);">Valid signature</td>
                         </tr>
                         <tr>
                             <td style="padding: 0.75rem; border-bottom: 1px solid var(--color-border);"><strong>KeyGen + Sign (min)</strong></td>
-                            <td style="padding: 0.75rem; border-bottom: 1px solid var(--color-border);">57,526 cyc (460.2 µs)</td>
-                            <td style="padding: 0.75rem; border-bottom: 1px solid var(--color-border);">85,270 cyc (682.2 µs)</td>
+                            <td style="padding: 0.75rem; border-bottom: 1px solid var(--color-border);">40,310 cyc (322.5 µs)</td>
+                            <td style="padding: 0.75rem; border-bottom: 1px solid var(--color-border);">59,885 cyc (479.1 µs)</td>
+                            <td style="padding: 0.75rem; border-bottom: 1px solid var(--color-border);">84,917 cyc (679.3 µs)</td>
                             <td style="padding: 0.75rem; border-bottom: 1px solid var(--color-border);">Sum of KeyGen (avg) and Sign (min)</td>
                         </tr>
                         <tr>
                             <td style="padding: 0.75rem;"><strong>KeyGen + Sign (avg, N=500)</strong></td>
-                            <td style="padding: 0.75rem;">129,369 cyc (1.035 ms)</td>
-                            <td style="padding: 0.75rem;">203,509 cyc (1.628 ms)</td>
+                            <td style="padding: 0.75rem;">124,915 cyc (999.3 µs)</td>
+                            <td style="padding: 0.75rem;">211,026 cyc (1.688 ms)</td>
+                            <td style="padding: 0.75rem;">235,372 cyc (1.883 ms)</td>
                             <td style="padding: 0.75rem;">Sum of the KeyGen and Sign averages</td>
                         </tr>
                     </tbody>
@@ -193,43 +200,45 @@
                             <th style="padding: 0.75rem; border-bottom: 1px solid var(--color-border);">Metric</th>
                             <th style="padding: 0.75rem; border-bottom: 1px solid var(--color-border);">ML-DSA-44</th>
                             <th style="padding: 0.75rem; border-bottom: 1px solid var(--color-border);">ML-DSA-65</th>
+                            <th style="padding: 0.75rem; border-bottom: 1px solid var(--color-border);">ML-DSA-87</th>
                         </tr>
                     </thead>
                     <tbody>
                         <tr>
                             <td style="padding: 0.75rem; border-bottom: 1px solid var(--color-border);"><strong>Slice LUTs</strong> (Logic / Memory)</td>
-                            <td style="padding: 0.75rem; border-bottom: 1px solid var(--color-border);">18,728 (18,677 / 51)</td>
-                            <td style="padding: 0.75rem; border-bottom: 1px solid var(--color-border);">18,203 (18,153 / 50)</td>
+                            <td style="padding: 0.75rem; border-bottom: 1px solid var(--color-border);">18,667 (18,616 / 51)</td>
+                            <td style="padding: 0.75rem; border-bottom: 1px solid var(--color-border);">18,079 (18,029 / 50)</td>
+                            <td style="padding: 0.75rem; border-bottom: 1px solid var(--color-border);">18,388 (18,337 / 50)</td>
                         </tr>
                         <tr>
                             <td style="padding: 0.75rem; border-bottom: 1px solid var(--color-border);"><strong>Slice Registers</strong></td>
-                            <td style="padding: 0.75rem; border-bottom: 1px solid var(--color-border);">11,354</td>
-                            <td style="padding: 0.75rem; border-bottom: 1px solid var(--color-border);">11,472</td>
+                            <td style="padding: 0.75rem; border-bottom: 1px solid var(--color-border);">11,286</td>
+                            <td style="padding: 0.75rem; border-bottom: 1px solid var(--color-border);">11,382</td>
+                            <td style="padding: 0.75rem; border-bottom: 1px solid var(--color-border);">11,514</td>
                         </tr>
                         <tr>
                             <td style="padding: 0.75rem; border-bottom: 1px solid var(--color-border);"><strong>Slices</strong></td>
-                            <td style="padding: 0.75rem; border-bottom: 1px solid var(--color-border);">6,087</td>
+                            <td style="padding: 0.75rem; border-bottom: 1px solid var(--color-border);">5,992</td>
                             <td style="padding: 0.75rem; border-bottom: 1px solid var(--color-border);">5,937</td>
+                            <td style="padding: 0.75rem; border-bottom: 1px solid var(--color-border);">5,989</td>
                         </tr>
                         <tr>
                             <td style="padding: 0.75rem; border-bottom: 1px solid var(--color-border);"><strong>Block RAM Tile</strong></td>
                             <td style="padding: 0.75rem; border-bottom: 1px solid var(--color-border);">10.5</td>
                             <td style="padding: 0.75rem; border-bottom: 1px solid var(--color-border);">11.5</td>
+                            <td style="padding: 0.75rem; border-bottom: 1px solid var(--color-border);">18.5</td>
                         </tr>
                         <tr>
                             <td style="padding: 0.75rem; border-bottom: 1px solid var(--color-border);"><strong>DSPs</strong></td>
                             <td style="padding: 0.75rem; border-bottom: 1px solid var(--color-border);">32</td>
                             <td style="padding: 0.75rem; border-bottom: 1px solid var(--color-border);">32</td>
+                            <td style="padding: 0.75rem; border-bottom: 1px solid var(--color-border);">32</td>
                         </tr>
                         <tr>
                             <td style="padding: 0.75rem; border-bottom: 1px solid var(--color-border);"><strong>F7 / F8 Muxes</strong></td>
-                            <td style="padding: 0.75rem; border-bottom: 1px solid var(--color-border);">464 / 104</td>
-                            <td style="padding: 0.75rem; border-bottom: 1px solid var(--color-border);">412 / 103</td>
-                        </tr>
-                        <tr>
-                            <td style="padding: 0.75rem;"><strong>BUFGCTRL</strong></td>
-                            <td style="padding: 0.75rem;">1</td>
-                            <td style="padding: 0.75rem;">1</td>
+                            <td style="padding: 0.75rem; border-bottom: 1px solid var(--color-border);">472 / 106</td>
+                            <td style="padding: 0.75rem; border-bottom: 1px solid var(--color-border);">473 / 102</td>
+                            <td style="padding: 0.75rem; border-bottom: 1px solid var(--color-border);">424 / 104</td>
                         </tr>
                     </tbody>
                 </table>
