@@ -11,7 +11,7 @@
     <link rel="canonical" href="https://vic-ip.com/ml-dsa.html" />
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="ACVP-verified FIPS 204 ML-DSA post-quantum digital signature hardware IP core. Ultra-lean monolithic RTL supporting ML-DSA-44 and ML-DSA-65, with ML-DSA-87 and expanded SCA countermeasures in development." />
+    <meta name="description" content="ACVP-verified FIPS 204 ML-DSA post-quantum digital signature hardware IP core. Ultra-lean monolithic RTL supporting ML-DSA-44, ML-DSA-65, and ML-DSA-87 with configurable pre-synthesis SCA protection." />
 
     <title>Vicip | ML-DSA PQC IP Core - NIST FIPS 204 Compliance</title>
     
@@ -23,7 +23,7 @@
       "@context": "https://schema.org/",
       "@type": "TechArticle",
       "name": "VIC-ML-DSA-X Post-Quantum Digital Signature IP Core",
-      "description": "Ultra-lean, ACVP-verified, SCA-protected monolithic RTL hardware IP core implementing NIST FIPS 204 ML-DSA-44 and ML-DSA-65, with ML-DSA-87 and expanded side-channel countermeasures under active development.",
+      "description": "Ultra-lean, ACVP-verified, SCA-protected monolithic RTL hardware IP core implementing NIST FIPS 204 ML-DSA-44, ML-DSA-65, and ML-DSA-87.",
       "brand": {
         "@type": "Brand",
         "name": "Vicip"
@@ -71,7 +71,7 @@
             <h2 class="callout-title">Quantum-Resistant Digital Signatures in Pure Hardware</h2>
             <p class="callout-subtitle">NIST FIPS 204 establishes the post-quantum standard for verifiable firmware, boot, and device authentication.</p>
             <div class="callout-content">
-                <p>VIC-ML-DSA-X is a monolithic hardware IP core implementing the NIST FIPS 204 Module-Lattice-Based Digital Signature Algorithm (ML-DSA) standard for ML-DSA-44 and ML-DSA-65. Built as a self-contained hardware state machine without a soft processor or external firmware dependency, it executes key generation, signing, and verification entirely in hardware.</p>
+                <p>VIC-ML-DSA-X is a monolithic hardware IP core implementing the NIST FIPS 204 Module-Lattice-Based Digital Signature Algorithm (ML-DSA) standard for ML-DSA-44, ML-DSA-65, and ML-DSA-87. Built as a self-contained hardware state machine without a soft processor or external firmware dependency, it executes key generation, signing, and verification entirely in hardware.</p>
                 <p>Developed in-house by Vicip with zero third-party IP dependencies, the core synthesizes compactly at 125 MHz (8 ns) on 7-Series FPGA fabric with standard AMBA APB control and AXI4-Stream data interfaces, keeping secret key state internal between KeyGen and Signing without external serialization.</p>
             </div>
         </div>
@@ -83,8 +83,8 @@
             
             <div class="grid-2">
                 <div class="card product-card">
-                    <h3>FIPS 204 Parameter Set Support</h3>
-                    <p>Supports ML-DSA-44 and ML-DSA-65 parameter sets via a single configurable RTL core defined at synthesis time through a Verilog parameter. <strong>ML-DSA-87 is currently under active development</strong> to complete full parameter-set coverage.</p>
+                    <h3>Full FIPS 204 Parameter Set Support</h3>
+                    <p>Supports ML-DSA-44, ML-DSA-65, and ML-DSA-87 parameter sets via a single configurable RTL core defined at synthesis time through a Verilog parameter.</p>
                 </div>
 
                 <div class="card product-card">
@@ -93,10 +93,8 @@
                 </div>
                 
                 <div class="card product-card">
-                    <h3>Algorithmic SCA Protection &amp; Roadmap</h3>
-                    <p>Features two pre-synthesis parameters: one enables Keccak time desynchronization (pseudo-random cycle stall injection inside the SHAKE/Keccak sponge datapath) combined with a random delay with pseudo-random dummy switching activity after each invalid <em>z</em> or <em>h</em> check; the second enables an optional constant-iteration signing flow on rejected <em>z</em> or <em>h</em> checks.
-
-</p>
+                    <h3>Algorithmic SCA Protection</h3>
+                    <p>Features two pre-synthesis parameters: one enables Keccak time desynchronization (pseudo-random cycle stall injection inside the SHAKE/Keccak sponge datapath) combined with a random delay with pseudo-random dummy switching activity after each invalid <em>z</em> or <em>h</em> check; the second enables an optional constant-iteration signing flow on rejected <em>z</em> or <em>h</em> checks.</p>
                 </div>
 
                 <div class="card product-card">
@@ -119,10 +117,9 @@
 
     <section class="white-callout">
         <div class="container">
-            <h2>Supported Modes &amp; Development Roadmap</h2>
+            <h2>Supported Modes &amp; Deliverables</h2>
             <p>
-                The current release provides pre-synthesis standalone builds for <strong>ML-DSA-44</strong> and <strong>ML-DSA-65</strong> with always-on Keccak random stall injection and optional constant-iteration signing execution. 
-                <strong>Under Development:</strong> Support for the <strong>ML-DSA-87</strong> parameter set alongside <strong>additional hardware side-channel countermeasures</strong> for higher-assurance physical security tiers.
+                Pre-synthesis standalone builds are deliverable for all three NIST FIPS 204 parameter sets: <strong>ML-DSA-44</strong>, <strong>ML-DSA-65</strong>, and <strong>ML-DSA-87</strong>. Both Keccak time desynchronization (with random delay and pseudo-random dummy switching activity on invalid <em>z</em> or <em>h</em> checks) and constant-iteration signing are selectable via pre-synthesis parameters.
             </p>
         </div>
     </section>
@@ -130,7 +127,7 @@
     <section class="product-listing">
         <div class="container">
             <p style="margin-bottom: 1rem; font-size: 0.95rem; color: var(--color-text-secondary);">
-                <strong>Latency &amp; Throughput Summary</strong> — AMD/Xilinx Artix-7 200T, 125 MHz (8 ns clock period). Random stall injection was disabled for the reported cycle counts. Secret key state remains internal between KeyGen and Signature without external serialization:
+                <strong>Latency &amp; Throughput Summary</strong> — AMD/Xilinx Artix-7 200T, 125 MHz (8 ns clock period). Keccak random stall injection (with non-zero seed enforcement) is optional and was disabled for the reported cycle counts. Secret key state remains internal between KeyGen and Signature without external serialization:
             </p>
 
             <div style="overflow-x: auto; margin-bottom: 2rem;">
@@ -210,7 +207,7 @@
                             <td style="padding: 0.75rem; border-bottom: 1px solid var(--color-border);"><strong>Slice LUTs</strong> (Logic / Memory)</td>
                             <td style="padding: 0.75rem; border-bottom: 1px solid var(--color-border);">18,667 (18,616 / 51)</td>
                             <td style="padding: 0.75rem; border-bottom: 1px solid var(--color-border);">18,079 (18,029 / 50)</td>
-                            <td style="padding: 0.75rem; border-bottom: 1px solid var(--color-border);">18,388 (18,337 / 50)</td>
+                            <td style="padding: 0.75rem; border-bottom: 1px solid var(--color-border);">18,388 (18,337 / 51)</td>
                         </tr>
                         <tr>
                             <td style="padding: 0.75rem; border-bottom: 1px solid var(--color-border);"><strong>Slice Registers</strong></td>
@@ -249,24 +246,13 @@
                 </div>
             </div>
 
-            <div class="grid-2">
-                <div class="card product-card" style="display: flex; flex-direction: column; justify-content: space-between; background-color: #ffffff; border: 1px solid var(--color-border);">
-                    <div>
-                        <h3>Available Today: ML-DSA-44 &amp; ML-DSA-65</h3>
-                        <p><strong>Pre-Synthesis Standalone Configurations</strong></p>
-                        <p>Configure ML-DSA-44 or ML-DSA-65 at synthesis time with APB control plane, AXI4-Stream data plane (seeds, keys, messages, and signatures), always-on Keccak random stall injection, and optional constant-iteration signing.</p>
-                    </div>
-                    <a href="contact.html" class="btn btn-primary" style="align-self: flex-start; margin-top: 1.5rem;">REQUEST EVALUATION LICENSING</a>
+            <div class="card product-card" style="display: flex; flex-direction: column; justify-content: space-between; background-color: #ffffff; border: 1px solid var(--color-border);">
+                <div>
+                    <h3>Available Today: ML-DSA-44, ML-DSA-65 &amp; ML-DSA-87</h3>
+                    <p><strong>Pre-Synthesis Standalone Configurations</strong></p>
+                    <p>Configure ML-DSA-44, ML-DSA-65, or ML-DSA-87 at synthesis time with APB control plane, AXI4-Stream data plane (seeds, keys, messages, and signatures), configurable Keccak time desynchronization with random delay and pseudo-random dummy switching activity, and optional constant-iteration signing.</p>
                 </div>
-
-                <div class="card product-card" style="display: flex; flex-direction: column; justify-content: space-between; background-color: var(--color-hover); border: 1px solid var(--color-border);">
-                    <div>
-                        <h3>In Development: ML-DSA-87 &amp; Expanded SCA</h3>
-                        <p><strong>Next-Generation Parameter &amp; Hardening Roadmap</strong></p>
-                        <p>Support for NIST security level 5 (<strong>ML-DSA-87</strong>) and <strong>additional side-channel countermeasures</strong> are actively under development. Contact our engineering team for early-access schedules and custom parameter targets.</p>
-                    </div>
-                    <a href="contact.html" class="btn btn-primary" style="align-self: flex-start; margin-top: 1.5rem;">INQUIRE ABOUT ROADMAP</a>
-                </div>
+                <a href="contact.html" class="btn btn-primary" style="align-self: flex-start; margin-top: 1.5rem;">REQUEST EVALUATION LICENSING</a>
             </div>
         </div>
     </section>
@@ -303,7 +289,7 @@
     <section class="dark-callout">
         <div class="container">
             <h2>Ready to secure your design with FIPS 204 signatures?</h2>
-            <p>Contact Vicip for evaluation licensing, ASIC target metrics, custom parameter configurations, or early updates on ML-DSA-87 and upcoming SCA features.</p>
+            <p>Contact Vicip for evaluation licensing, ASIC target metrics, or custom parameter configurations.</p>
             <div style="margin-top: 2rem; display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap;">
                 <a href="resources.html" class="btn btn-secondary">TECHNICAL RESOURCES</a>
                 <a href="contact.html" class="btn btn-primary">CONTACT ENGINEERING</a>
@@ -335,9 +321,9 @@
         </div>
 
         <div class="container footer-copyright">
-            &copy; 2025 Vicip. All rights reserved.
-        </div>
-    </footer>
+            &copy; 2026 Vicip. All rights reserved.
+        </div>
+    </footer>
 
 </body>
 </html>
