@@ -94,7 +94,9 @@
                 
                 <div class="card product-card">
                     <h3>Algorithmic SCA Protection &amp; Roadmap</h3>
-                    <p>Combines always-on Keccak time desynchronization (pseudo-random cycle stall injection inside the SHAKE/Keccak sponge datapath) with a pre-synthesis optional constant-iteration signing flow on rejected <em>z</em> or <em>h</em> checks. <strong>Additional side-channel countermeasures</strong> (such as execution shuffling and masked gadgets) are currently under development.</p>
+                    <p>Features two pre-synthesis parameters: one enables Keccak time desynchronization (pseudo-random cycle stall injection inside the SHAKE/Keccak sponge datapath) combined with a random delay with pseudo-random dummy switching activity after each invalid <em>z</em> or <em>h</em> check; the second enables an optional constant-iteration signing flow on rejected <em>z</em> or <em>h</em> checks.
+
+</p>
                 </div>
 
                 <div class="card product-card">
@@ -128,7 +130,7 @@
     <section class="product-listing">
         <div class="container">
             <p style="margin-bottom: 1rem; font-size: 0.95rem; color: var(--color-text-secondary);">
-                <strong>Latency &amp; Throughput Summary</strong> — AMD/Xilinx Artix-7 200T, 125 MHz (8 ns clock period). All cycle counts include always-on Keccak random stall injection (with non-zero seed enforcement). Secret key state remains internal between KeyGen and Signature without external serialization:
+                <strong>Latency &amp; Throughput Summary</strong> — AMD/Xilinx Artix-7 200T, 125 MHz (8 ns clock period). Random stall injection was disabled for the reported cycle counts. Secret key state remains internal between KeyGen and Signature without external serialization:
             </p>
 
             <div style="overflow-x: auto; margin-bottom: 2rem;">
