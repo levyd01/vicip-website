@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-3DBSX8DK7Z"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-3DBSX8DK7Z');
+    </script>
+    <link rel="canonical" href="https://vic-ip.com/sha2-core.html" />
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="FIPS 180-4 SHA-256 and SHA-512 IP cores in Verilog-2001, available in both static single-mode and runtime-selectable dual-mode configurations." />
+
+    <title>Vicip | SHA-2 IP Core Family (SHA-256 / SHA-512)</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="container navbar">
+            <a href="/" class="logo">
+                <img src="vicip_logo.png" alt="Vicip Logo" class="logo-img">
+            </a>
+
+            <nav class="nav-links">
+                <a href="products.html">PRODUCTS</a>
+                <a href="industries.html">INDUSTRIES</a>
+                <a href="resources.html">RESOURCES</a>
+                <a href="contact.html">CONTACT</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="container">
+            <h1>SHA-2 IP Core Family</h1>
+            <p>FIPS 180-4 compliant SHA-256 and SHA-512 hardware engines in plain Verilog-2001 — available in both static single-mode and runtime-selectable dual-mode flavors.</p>
+        </div>
+    </section>
+
+    <section class="product-listing">
+        <div class="container">
+            <div class="grid-2">
+                <div class="card product-card">
+                    <h3>Static SHA-2 Engine</h3>
+                    <p>Fixed-configuration SHA-256 or SHA-512 core tailored for minimum area and straightforward integration when only one hash width is required.</p>
+                    <ul style="margin-top: 0.5rem; margin-left: 1.5rem;">
+                        <li>Dedicated SHA-256 or SHA-512 build-time option</li>
+                        <li>Built-in FIPS 180-4 padding and block streaming</li>
+                        <li>Supports zero-length messages, partial final beats, and multi-block spillover</li>
+                    </ul>
+                </div>
+
+                <div class="card product-card">
+                    <h3>Dynamic SHA-256 / SHA-512 Engine</h3>
+                    <p>Runtime-selectable dual-mode core designed for systems that switch between SHA-256 and SHA-512 on the fly without resetting or duplicating hardware.</p>
+                    <ul style="margin-top: 0.5rem; margin-left: 1.5rem;">
+                        <li>Per-message runtime mode switching between SHA-256 and SHA-512</li>
+                        <li>Cached mid-state reuse with prior bit-length offset support</li>
+                        <li>Full stall and valid/ready backpressure handling</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="card product-card" style="margin-top: 2rem; background-color: var(--color-hover);">
+                <h3 style="color: var(--color-accent);">Verification &amp; PQC Integration Scope</h3>
+                <p>Both flavors are delivered with self-checking Verilog-2001 testbenches covering FIPS 180-4 reference vectors, exact block boundaries, randomized stalls and backpressure, mid-state equivalence, and mid-stream reset recovery:</p>
+                <ul style="margin: 1rem 0 1rem 1.5rem;">
+                    <li>Back-to-back messaging and mode transitions without reset</li>
+                    <li>Foundation for future SLH-DSA (FIPS 205) SHA-2 hardware controllers</li>
+                    <li>Customizable for AXI4-Stream, FIFO, or register-mapped system wrappers</li>
+                </ul>
+                <p><strong>Note:</strong> Standalone FIPS 180-4 SHA-256 and SHA-512 modes only (no SHA-224, SHA-384, or RFC 8017 MGF1 logic bundled). See also our <a href="sha3-core.html">SHA3/SHAKE IP Core</a>.</p>
+                <a href="contact.html" class="btn btn-primary" style="margin-top: 1rem;">DISCUSS INTEGRATION OPTIONS</a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container footer-content">
+            <div class="footer-logo">
+                <a href="/"> <img src="vicip_logo.png" alt="Vicip Logo" class="footer-img">
+                </a>
+            </div>
+
+            <div class="footer-links">
+                <a href="products.html">Products</a>
+                <a href="industries.html">Industries</a>
+                <a href="resources.html">Resources</a>
+                <a href="contact.html">Contact</a>
+            </div>
+
+            <div class="footer-address">
+                <strong>Vicip Ltd.</strong><br>
+                Diogenous 7<br>
+                Xylofagou 7520, Cyprus<br><br>
+                CID Number: HE 455615<br>
+                TAX ID: CY60043877H
+            </div>
+        </div>
+
+        <div class="container footer-copyright">
+            &copy; 2026 Vicip. All rights reserved.
+        </div>
+    </footer>
+
+</body>
+</html>
